@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Jumpscare Delay</title>
+<style>
+    body {
+        margin: 0;
+        background: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    #start {
+        font-size: 24px;
+        padding: 15px 25px;
+        background: #222;
+        color: white;
+        border-radius: 10px;
+    }
+
+    video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<button id="start">Yang mau 10k Pencet Ini</button>
+
+<video id="vid" src="https://files.catbox.moe/0hrtb7.mp4" playsinline></video>
+<audio id="aud" src="https://files.catbox.moe/1f1iyn.mp4"></audio>
+
+<script>
+start.onclick = () => {
+    start.style.display = "none"; // tombol hilang
+
+    // Delay 2 detik sebelum mulai
+    setTimeout(() => {
+        const v = document.getElementById("vid");
+        const a = document.getElementById("aud");
+
+        v.style.display = "block";
+        v.play();
+        a.play();
+    }, 5000);
+};
+</script>
+
+</body>
+</html>
